@@ -1,0 +1,24 @@
+streamlit
+pandas
+numpy
+plotly
+statsmodels
+
+
+Technologies Used
+
+Python – Core programming language
+
+Pandas – Data loading and manipulation
+
+NumPy – Numerical computations
+
+Statsmodels – Time-series forecasting (Exponential Smoothing)
+
+Streamlit – Interactive web dashboard
+
+Plotly – Data visualization (gauge chart)
+
+Visual Studio Code – Development environment
+
+Google Colab – Initial data preparation and testing
